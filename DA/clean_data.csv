@@ -1,0 +1,31 @@
+brand,model,year,price,rating,reviews,prev_price,category,url_slug
+Apple,iPhone SE 3rd Gen,2022,43900,4.3,55000,39900.0,Budget,apple-iphone-se-3rd-gen
+Apple,iPhone 13,2022,59900,4.7,210000,69900.0,Upper-mid,apple-iphone-13
+Apple,iPhone 14,2022,79999,4.7,142000,74999.0,Upper-mid,apple-iphone-14
+Apple,iPhone 14 Plus,2022,89999,4.5,61000,,Upper-mid,apple-iphone-14-plus
+Apple,iPhone 14 Pro,2022,129900,4.8,98000,119900.0,Premium,apple-iphone-14-pro
+Apple,iPhone 14 Pro Max,2022,139900,4.8,84000,129900.0,Premium,apple-iphone-14-pro-max
+Apple,iPhone 15,2023,79999,4.6,175000,79999.0,Upper-mid,apple-iphone-15
+Apple,iPhone 15 Plus,2023,89999,4.5,72000,89999.0,Upper-mid,apple-iphone-15-plus
+Apple,iPhone 15 Pro,2023,134900,4.7,110000,129900.0,Premium,apple-iphone-15-pro
+Apple,iPhone 15 Pro Max,2023,159900,4.8,95000,139900.0,Premium,apple-iphone-15-pro-max
+Apple,iPhone 16,2024,79999,4.6,130000,79999.0,Upper-mid,apple-iphone-16
+Apple,iPhone 16 Plus,2024,89999,4.5,68000,89999.0,Upper-mid,apple-iphone-16-plus
+Apple,iPhone 16 Pro,2024,119900,4.7,102000,134900.0,Premium,apple-iphone-16-pro
+Apple,iPhone 16 Pro Max,2024,144900,4.8,88000,159900.0,Premium,apple-iphone-16-pro-max
+Samsung,Galaxy F23 5G,2022,14999,4.1,88000,,Budget,samsung-galaxy-f23-5g
+Samsung,Galaxy A53 5G,2022,26999,4.3,195000,27999.0,Mid,samsung-galaxy-a53-5g
+Samsung,Galaxy M53 5G,2022,26999,4.2,112000,23999.0,Mid,samsung-galaxy-m53-5g
+Samsung,Galaxy S22,2022,72999,4.4,88000,74999.0,Upper-mid,samsung-galaxy-s22
+Samsung,Galaxy S22+,2022,84999,4.3,42000,79999.0,Upper-mid,samsung-galaxy-s22-plus
+Samsung,Galaxy S22 Ultra,2022,109999,4.5,76000,107999.0,Premium,samsung-galaxy-s22-ultra
+Samsung,Galaxy A54 5G,2023,38999,4.3,168000,26999.0,Mid,samsung-galaxy-a54-5g
+Samsung,Galaxy M54 5G,2023,30999,4.2,98000,26999.0,Mid,samsung-galaxy-m54-5g
+Samsung,Galaxy S23,2023,74999,4.4,94000,72999.0,Upper-mid,samsung-galaxy-s23
+Samsung,Galaxy S23+,2023,94999,4.3,51000,84999.0,Upper-mid,samsung-galaxy-s23-plus
+Samsung,Galaxy S23 Ultra,2023,124999,4.6,81000,109999.0,Premium,samsung-galaxy-s23-ultra
+Samsung,Galaxy A55 5G,2024,38999,4.3,145000,38999.0,Mid,samsung-galaxy-a55-5g
+Samsung,Galaxy S24,2024,79999,4.5,105000,74999.0,Upper-mid,samsung-galaxy-s24
+Samsung,Galaxy S24+,2024,99999,4.4,60000,94999.0,Upper-mid,samsung-galaxy-s24-plus
+Samsung,Galaxy S24 Ultra,2024,129999,4.6,89000,124999.0,Premium,samsung-galaxy-s24-ultra
+Samsung,Galaxy Z Fold 6,2024,164999,4.4,22000,154999.0,Premium,samsung-galaxy-z-fold-6

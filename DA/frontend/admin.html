@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Add Shayari</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <header class="compact-header">
+    <nav class="nav">
+      <a class="brand" href="/">My Shayari</a>
+      <a class="nav-link" href="/">Gallery</a>
+    </nav>
+  </header>
+
+  <main class="admin-layout">
+    <section class="panel">
+      <p class="eyebrow">Upload</p>
+      <h1>Add a Shayari Image</h1>
+      <form id="uploadForm" class="upload-form">
+        <label class="field">
+          <span>Title</span>
+          <input name="title" type="text" placeholder="Example: Dil ki baat" required>
+        </label>
+
+        <div class="form-grid">
+          <label class="field">
+            <span>Category</span>
+            <input name="category" type="text" placeholder="Love, Sad, Life" value="General">
+          </label>
+          <label class="field">
+            <span>Language</span>
+            <select name="language">
+              <option>Hinglish</option>
+              <option>Hindi</option>
+              <option>Urdu</option>
+              <option>English</option>
+            </select>
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Description</span>
+          <textarea name="description" rows="4" placeholder="Optional caption or memory"></textarea>
+        </label>
+
+        <label class="file-drop">
+          <span>Choose shayari image</span>
+          <input id="imageInput" name="image" type="file" accept="image/png,image/jpeg,image/webp,image/gif" required>
+        </label>
+
+        <img id="previewImage" class="preview-image" alt="Selected shayari preview" hidden>
+        <button class="primary-button" type="submit">Upload Shayari</button>
+        <p id="formMessage" class="form-message" role="status"></p>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Manage</p>
+          <h2>Your Posts</h2>
+        </div>
+      </div>
+      <div id="adminPosts" class="admin-posts"></div>
+    </section>
+  </main>
+
+  <script src="/assets/admin.js"></script>
+</body>
+</html>

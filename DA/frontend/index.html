@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Shayari Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="/">My Shayari</a>
+      <a class="nav-link" href="/admin">Admin</a>
+    </nav>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Personal poetry archive</p>
+        <h1>Read my shayari, saved beautifully as images.</h1>
+        <p class="hero-text">A simple space where every visitor can browse feelings, words, and memories through image-based shayari.</p>
+      </div>
+    </section>
+  </header>
+
+  <main class="page-shell">
+    <section class="toolbar" aria-label="Filter shayari">
+      <label class="field">
+        <span>Search</span>
+        <input id="searchInput" type="search" placeholder="Search title or caption">
+      </label>
+      <label class="field">
+        <span>Category</span>
+        <select id="categoryFilter">
+          <option value="">All categories</option>
+        </select>
+      </label>
+    </section>
+
+    <section id="gallery" class="gallery" aria-live="polite"></section>
+    <p id="emptyState" class="empty-state" hidden>No shayari images found.</p>
+  </main>
+
+  <script src="/assets/app.js"></script>
+</body>
+</html>
